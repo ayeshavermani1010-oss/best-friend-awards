@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Friend Awards</title>
+<style>
+  body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(to right, #ffedf0, #fff0f5);
+    text-align: center;
+    padding: 20px;
+  }
+
+  h1 {
+    color: #ff1493;
+    margin-bottom: 20px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  li {
+    background: #ffe4e1;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    position: relative;
+  }
+
+  li:hover {
+    transform: scale(1.05);
+    background: #ffb6c1;
+  }
+
+  .description {
+    display: none;
+    margin-top: 5px;
+    font-size: 0.9em;
+    color: #800000;
+  }
+
+  p {
+    margin-top: 30px;
+    font-size: 1.3em;
+    color: #ff69b4;
+  }
+</style>
+</head>
+<body>
+
+<h1>🏆 Best Friend Awards for [Your BFF’s Name] 🏆</h1>
+
+<ul>
+  <li>Best Hug Dealer Award
+    <div class="description">For the warmest hugs that melt your heart!</div>
+  </li>
+  <li>CEO of Laughs Award
+    <div class="description">Because laughter is guaranteed around you.</div>
+  </li>
+  <li>24/7 Therapist Award
+    <div class="description">Always ready to listen to my rants.</div>
+  </li>
+  <li>Partner in Crime Award
+    <div class="description">For all our crazy adventures together.</div>
+  </li>
+  <li>Human Diary Award
+    <div class="description">Keeps all my secrets safe.</div>
+  </li>
+  <li>Biggest Hype Machine Award
+    <div class="description">Cheering me on like no one else!</div>
+  </li>
+  <li>Unpaid Photographer Award
+    <div class="description">Capturing memories one click at a time.</div>
+  </li>
+  <li>Forever Soulmate Award
+    <div class="description">Because best friends are soulmates too.</div>
+  </li>
+  <li>Late-Night Call MVP
+    <div class="description">Always answers my 2 AM calls.</div>
+  </li>
+  <li>Heart of Gold Award
+    <div class="description">For having the kindest heart ever.</div>
+  </li>
+  <li>Best Comedian Award
+    <div class="description">Never fails to make me laugh.</div>
+  </li>
+  <li>Snack Queen/King Award
+    <div class="description">Always sharing the best snacks!</div>
+  </li>
+  <li>Fashion Icon Award
+    <div class="description">Serving looks every time.</div>
+  </li>
+  <li>Most Reliable GPS Award
+    <div class="description">Knows all the shortcuts and directions.</div>
+  </li>
+  <li>Memory Maker Award
+    <div class="description">Creating unforgettable memories together.</div>
+  </li>
+</ul>
+
+<p>💖 You’re the best, [Your BFF’s Name]! 💖</p>
+
+<script>
+  const awards = document.querySelectorAll('li');
+  awards.forEach(award => {
+    award.addEventListener('click', () => {
+      const desc = award.querySelector('.description');
+      desc.style.display = desc.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+</body>
+</html>
